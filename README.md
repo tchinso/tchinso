@@ -20,7 +20,7 @@
 
 # 냥캣 (`tchinso`) GitHub Profile
 
-> Last refreshed automatically: **2026-12-02 16:05 UTC**
+> Last refreshed automatically: **2026-12-04 10:15 UTC**
 
 ## Language ratio across my repositories
 
@@ -95,8 +95,8 @@ pie showData
 | 16 | `.gitignore` | 29 |
 | 17 | `.glb` | 20 |
 | 18 | `.jpg` | 17 |
-| 19 | `.ps1` | 14 |
-| 20 | `.yml` | 14 |
+| 19 | `.yml` | 14 |
+| 20 | `.ps1` | 14 |
 | 21 | `.cjs` | 14 |
 | 22 | `.gitattributes` | 13 |
 | 23 | `.csproj` | 12 |
