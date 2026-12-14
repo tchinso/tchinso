@@ -1,6 +1,9 @@
 ## Recent repositories
 
 <table width="100%">
+<tr><td align="center"><a href="https://github.com/tchinso/fav"><img alt="fav" src="https://img.shields.io/static/v1?label=fav&message=Updated+2026-12-14&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/blogu"><img alt="blogu" src="https://img.shields.io/static/v1?label=blogu&message=Updated+2026-12-14&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/agent-md"><img alt="agent-md" src="https://img.shields.io/static/v1?label=agent-md&message=Updated+2026-12-14&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/NyanKat-Tab"><img alt="NyanKat-Tab" src="https://img.shields.io/static/v1?label=NyanKat-Tab&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/Pandre_KR"><img alt="Pandre_KR" src="https://img.shields.io/static/v1?label=Pandre_KR&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/MekiCopy"><img alt="MekiCopy" src="https://img.shields.io/static/v1?label=MekiCopy&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
@@ -8,19 +11,16 @@
 <tr><td align="center"><a href="https://github.com/tchinso/Favorites"><img alt="Favorites" src="https://img.shields.io/static/v1?label=Favorites&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/MyBots"><img alt="MyBots" src="https://img.shields.io/static/v1?label=MyBots&message=Updated+2026-12-10&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/YaoVPN"><img alt="YaoVPN" src="https://img.shields.io/static/v1?label=YaoVPN&message=Updated+2026-12-10&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/blogu"><img alt="blogu" src="https://img.shields.io/static/v1?label=blogu&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/PersonalWiki"><img alt="PersonalWiki" src="https://img.shields.io/static/v1?label=PersonalWiki&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/rclone-setup"><img alt="rclone-setup" src="https://img.shields.io/static/v1?label=rclone-setup&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/ScreenDimmer"><img alt="ScreenDimmer" src="https://img.shields.io/static/v1?label=ScreenDimmer&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/BaiduRenamer"><img alt="BaiduRenamer" src="https://img.shields.io/static/v1?label=BaiduRenamer&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/Public-Data"><img alt="Public-Data" src="https://img.shields.io/static/v1?label=Public-Data&message=Updated+2026-12-07&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/fav"><img alt="fav" src="https://img.shields.io/static/v1?label=fav&message=Updated+2026-12-07&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/stash-plugins"><img alt="stash-plugins" src="https://img.shields.io/static/v1?label=stash-plugins&message=Updated+2026-11-29&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 </table>
 
 # 냥캣 (`tchinso`) GitHub Profile
 
-> Last refreshed automatically: **2026-12-12 22:35 UTC**
+> Last refreshed automatically: **2026-12-14 08:58 UTC**
 
 ## Language ratio across my repositories
 
@@ -30,7 +30,7 @@ pie showData
     "JavaScript" : 11216463
     "Python" : 3138232
     "C#" : 1344919
-    "HTML" : 1129615
+    "HTML" : 1129910
     "CSS" : 827262
     "Rust" : 611002
     "C" : 150219
@@ -47,7 +47,7 @@ pie showData
 | JavaScript | 11,216,463 | 59.9% |
 | Python | 3,138,232 | 16.7% |
 | C# | 1,344,919 | 7.2% |
-| HTML | 1,129,615 | 6.0% |
+| HTML | 1,129,910 | 6.0% |
 | CSS | 827,262 | 4.4% |
 | Rust | 611,002 | 3.3% |
 | C | 150,219 | 0.8% |
@@ -67,7 +67,7 @@ pie showData
     ".js" : 493
     ".webp" : 467
     ".py" : 192
-    ".md" : 141
+    ".md" : 144
     ".cs" : 131
     ".json" : 101
 ```
@@ -82,7 +82,7 @@ pie showData
 | 3 | `.js` | 493 |
 | 4 | `.webp` | 467 |
 | 5 | `.py` | 192 |
-| 6 | `.md` | 141 |
+| 6 | `.md` | 144 |
 | 7 | `.cs` | 131 |
 | 8 | `.json` | 101 |
 | 9 | `.html` | 90 |
@@ -97,13 +97,13 @@ pie showData
 | 18 | `.glb` | 20 |
 | 19 | `.jpg` | 18 |
 | 20 | `.gitattributes` | 16 |
-| 21 | `.cjs` | 15 |
-| 22 | `.csproj` | 15 |
-| 23 | `.ps1` | 15 |
-| 24 | `.yml` | 15 |
+| 21 | `.yml` | 15 |
+| 22 | `.cjs` | 15 |
+| 23 | `.csproj` | 15 |
+| 24 | `.ps1` | 15 |
 | 25 | `.ico` | 12 |
-| 26 | `.spec` | 8 |
-| 27 | `.toml` | 8 |
+| 26 | `.toml` | 8 |
+| 27 | `.spec` | 8 |
 | 28 | `.c` | 8 |
 | 29 | `.h` | 8 |
 | 30 | `.mp3` | 7 |
