@@ -1,12 +1,14 @@
 ## Recent repositories
 
 <table width="100%">
+<tr><td align="center"><a href="https://github.com/tchinso/AGENTS.md"><img alt="AGENTS.md" src="https://img.shields.io/static/v1?label=AGENTS.md&message=Updated+2026-12-17&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/RuneShirayuki"><img alt="RuneShirayuki" src="https://img.shields.io/static/v1?label=RuneShirayuki&message=Updated+2026-12-17&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/dsh-pixai"><img alt="dsh-pixai" src="https://img.shields.io/static/v1?label=dsh-pixai&message=Updated+2026-12-17&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/dsh-codex"><img alt="dsh-codex" src="https://img.shields.io/static/v1?label=dsh-codex&message=Updated+2026-12-17&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/PersonalWiki"><img alt="PersonalWiki" src="https://img.shields.io/static/v1?label=PersonalWiki&message=Updated+2026-12-17&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/WebTrans"><img alt="WebTrans" src="https://img.shields.io/static/v1?label=WebTrans&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/dsh-codex"><img alt="dsh-codex" src="https://img.shields.io/static/v1?label=dsh-codex&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/dsh-pixai"><img alt="dsh-pixai" src="https://img.shields.io/static/v1?label=dsh-pixai&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/blogu"><img alt="blogu" src="https://img.shields.io/static/v1?label=blogu&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/fav"><img alt="fav" src="https://img.shields.io/static/v1?label=fav&message=Updated+2026-12-14&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/agent-md"><img alt="agent-md" src="https://img.shields.io/static/v1?label=agent-md&message=Updated+2026-12-14&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/NyanKat-Tab"><img alt="NyanKat-Tab" src="https://img.shields.io/static/v1?label=NyanKat-Tab&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/Pandre_KR"><img alt="Pandre_KR" src="https://img.shields.io/static/v1?label=Pandre_KR&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/MekiCopy"><img alt="MekiCopy" src="https://img.shields.io/static/v1?label=MekiCopy&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
@@ -14,25 +16,23 @@
 <tr><td align="center"><a href="https://github.com/tchinso/Favorites"><img alt="Favorites" src="https://img.shields.io/static/v1?label=Favorites&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/MyBots"><img alt="MyBots" src="https://img.shields.io/static/v1?label=MyBots&message=Updated+2026-12-10&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/YaoVPN"><img alt="YaoVPN" src="https://img.shields.io/static/v1?label=YaoVPN&message=Updated+2026-12-10&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/PersonalWiki"><img alt="PersonalWiki" src="https://img.shields.io/static/v1?label=PersonalWiki&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/rclone-setup"><img alt="rclone-setup" src="https://img.shields.io/static/v1?label=rclone-setup&message=Updated+2026-12-09&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 </table>
 
 # 냥캣 (`tchinso`) GitHub Profile
 
-> Last refreshed automatically: **2026-12-16 09:11 UTC**
+> Last refreshed automatically: **2026-12-17 23:36 UTC**
 
 ## Language ratio across my repositories
 
 ```mermaid
 pie showData
     title Language ratio by bytes across public repositories
-    "JavaScript" : 11302079
-    "Python" : 3138232
+    "JavaScript" : 11324008
+    "Python" : 3145233
+    "HTML" : 1402365
     "C#" : 1344919
-    "HTML" : 1135780
-    "CSS" : 827262
-    "Rust" : 611002
+    "CSS" : 827844
+    "Rust" : 729175
     "C" : 150219
     "PowerShell" : 109489
     "PLpgSQL" : 108299
@@ -44,12 +44,12 @@ pie showData
 
 | Language | Bytes | Ratio |
 | --- | ---: | ---: |
-| JavaScript | 11,302,079 | 60.0% |
-| Python | 3,138,232 | 16.7% |
-| C# | 1,344,919 | 7.1% |
-| HTML | 1,135,780 | 6.0% |
-| CSS | 827,262 | 4.4% |
-| Rust | 611,002 | 3.2% |
+| JavaScript | 11,324,008 | 58.8% |
+| Python | 3,145,233 | 16.3% |
+| HTML | 1,402,365 | 7.3% |
+| C# | 1,344,919 | 7.0% |
+| CSS | 827,844 | 4.3% |
+| Rust | 729,175 | 3.8% |
 | C | 150,219 | 0.8% |
 | PowerShell | 109,489 | 0.6% |
 | PLpgSQL | 108,299 | 0.6% |
@@ -63,13 +63,13 @@ pie showData
 pie showData
     title Top file extensions by file count
     ".m4a" : 6093
-    ".png" : 639
+    ".png" : 729
     ".js" : 494
     ".webp" : 467
-    ".py" : 192
-    ".md" : 152
+    ".py" : 193
+    ".md" : 155
     ".cs" : 131
-    ".json" : 104
+    ".json" : 106
 ```
 
 <details>
@@ -78,29 +78,29 @@ pie showData
 | Rank | Extension | Files |
 | --- | --- | ---: |
 | 1 | `.m4a` | 6,093 |
-| 2 | `.png` | 639 |
+| 2 | `.png` | 729 |
 | 3 | `.js` | 494 |
 | 4 | `.webp` | 467 |
-| 5 | `.py` | 192 |
-| 6 | `.md` | 152 |
+| 5 | `.py` | 193 |
+| 6 | `.md` | 155 |
 | 7 | `.cs` | 131 |
-| 8 | `.json` | 104 |
-| 9 | `.html` | 90 |
+| 8 | `.json` | 106 |
+| 9 | `.html` | 91 |
 | 10 | `.svg` | 70 |
-| 11 | `.mjs` | 58 |
+| 11 | `.mjs` | 59 |
 | 12 | `.gif` | 54 |
 | 13 | `.sql` | 51 |
 | 14 | `.css` | 47 |
 | 15 | `.txt` | 41 |
-| 16 | `.rs` | 35 |
+| 16 | `.rs` | 37 |
 | 17 | `.gitignore` | 33 |
 | 18 | `.glb` | 20 |
-| 19 | `.gitattributes` | 18 |
-| 20 | `.jpg` | 18 |
+| 19 | `.gitattributes` | 19 |
+| 20 | `.jpg` | 19 |
 | 21 | `.yml` | 17 |
 | 22 | `.ps1` | 16 |
-| 23 | `.cjs` | 15 |
-| 24 | `.csproj` | 15 |
+| 23 | `.csproj` | 15 |
+| 24 | `.cjs` | 15 |
 | 25 | `.ico` | 12 |
 | 26 | `.toml` | 8 |
 | 27 | `.spec` | 8 |
