@@ -1,6 +1,7 @@
 ## Recent repositories
 
 <table width="100%">
+<tr><td align="center"><a href="https://github.com/tchinso/NKExplorer"><img alt="NKExplorer" src="https://img.shields.io/static/v1?label=NKExplorer&message=Updated+2026-12-24&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/MekiCopy"><img alt="MekiCopy" src="https://img.shields.io/static/v1?label=MekiCopy&message=Updated+2026-12-22&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/PersonalWiki"><img alt="PersonalWiki" src="https://img.shields.io/static/v1?label=PersonalWiki&message=Updated+2026-12-21&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/dsh-cordis-editor"><img alt="dsh-cordis-editor" src="https://img.shields.io/static/v1?label=dsh-cordis-editor&message=Updated+2026-12-21&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
@@ -15,12 +16,11 @@
 <tr><td align="center"><a href="https://github.com/tchinso/Pandre_KR"><img alt="Pandre_KR" src="https://img.shields.io/static/v1?label=Pandre_KR&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/darkpsychology"><img alt="darkpsychology" src="https://img.shields.io/static/v1?label=darkpsychology&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/Favorites"><img alt="Favorites" src="https://img.shields.io/static/v1?label=Favorites&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/MyBots"><img alt="MyBots" src="https://img.shields.io/static/v1?label=MyBots&message=Updated+2026-12-10&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 </table>
 
 # 냥캣 (`tchinso`) GitHub Profile
 
-> Last refreshed automatically: **2026-12-23 00:27 UTC**
+> Last refreshed automatically: **2026-12-25 00:07 UTC**
 
 ## Language ratio across my repositories
 
@@ -29,12 +29,12 @@ pie showData
     title Language ratio by bytes across public repositories
     "JavaScript" : 11331547
     "Python" : 3795088
+    "C#" : 2230076
     "HTML" : 1420144
-    "C#" : 1344919
     "CSS" : 828702
     "Rust" : 733283
     "C" : 150219
-    "PowerShell" : 110407
+    "PowerShell" : 130586
     "PLpgSQL" : 108299
     "TypeScript" : 100150
 ```
@@ -44,14 +44,14 @@ pie showData
 
 | Language | Bytes | Ratio |
 | --- | ---: | ---: |
-| JavaScript | 11,331,547 | 56.9% |
-| Python | 3,795,088 | 19.0% |
-| HTML | 1,420,144 | 7.1% |
-| C# | 1,344,919 | 6.7% |
-| CSS | 828,702 | 4.2% |
-| Rust | 733,283 | 3.7% |
-| C | 150,219 | 0.8% |
-| PowerShell | 110,407 | 0.6% |
+| JavaScript | 11,331,547 | 54.4% |
+| Python | 3,795,088 | 18.2% |
+| C# | 2,230,076 | 10.7% |
+| HTML | 1,420,144 | 6.8% |
+| CSS | 828,702 | 4.0% |
+| Rust | 733,283 | 3.5% |
+| C | 150,219 | 0.7% |
+| PowerShell | 130,586 | 0.6% |
 | PLpgSQL | 108,299 | 0.5% |
 | TypeScript | 100,150 | 0.5% |
 
@@ -63,12 +63,12 @@ pie showData
 pie showData
     title Top file extensions by file count
     ".m4a" : 6093
-    ".png" : 729
+    ".png" : 731
     ".js" : 494
     ".webp" : 467
     ".py" : 222
-    ".md" : 155
-    ".cs" : 131
+    ".cs" : 196
+    ".md" : 156
     ".json" : 107
 ```
 
@@ -78,12 +78,12 @@ pie showData
 | Rank | Extension | Files |
 | --- | --- | ---: |
 | 1 | `.m4a` | 6,093 |
-| 2 | `.png` | 729 |
+| 2 | `.png` | 731 |
 | 3 | `.js` | 494 |
 | 4 | `.webp` | 467 |
 | 5 | `.py` | 222 |
-| 6 | `.md` | 155 |
-| 7 | `.cs` | 131 |
+| 6 | `.cs` | 196 |
+| 7 | `.md` | 156 |
 | 8 | `.json` | 107 |
 | 9 | `.html` | 92 |
 | 10 | `.svg` | 70 |
@@ -91,22 +91,22 @@ pie showData
 | 12 | `.gif` | 54 |
 | 13 | `.sql` | 51 |
 | 14 | `.css` | 47 |
-| 15 | `.txt` | 41 |
+| 15 | `.txt` | 42 |
 | 16 | `.rs` | 37 |
-| 17 | `.gitignore` | 33 |
-| 18 | `.glb` | 20 |
-| 19 | `.gitattributes` | 19 |
-| 20 | `.jpg` | 19 |
-| 21 | `.yml` | 17 |
-| 22 | `.ps1` | 16 |
-| 23 | `.csproj` | 15 |
+| 17 | `.gitignore` | 34 |
+| 18 | `.gitattributes` | 20 |
+| 19 | `.glb` | 20 |
+| 20 | `.ps1` | 19 |
+| 21 | `.jpg` | 19 |
+| 22 | `.csproj` | 18 |
+| 23 | `.yml` | 17 |
 | 24 | `.cjs` | 15 |
-| 25 | `.ico` | 12 |
-| 26 | `.spec` | 8 |
-| 27 | `.toml` | 8 |
-| 28 | `.c` | 8 |
-| 29 | `.h` | 8 |
-| 30 | `.mp3` | 7 |
+| 25 | `.ico` | 13 |
+| 26 | `.axaml` | 10 |
+| 27 | `.spec` | 8 |
+| 28 | `.toml` | 8 |
+| 29 | `.c` | 8 |
+| 30 | `.h` | 8 |
 
 </details>
 
