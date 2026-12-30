@@ -1,6 +1,8 @@
 ## Recent repositories
 
 <table width="100%">
+<tr><td align="center"><a href="https://github.com/tchinso/Grimpan"><img alt="Grimpan" src="https://img.shields.io/static/v1?label=Grimpan&message=Updated+2026-12-28&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/VidEdit"><img alt="VidEdit" src="https://img.shields.io/static/v1?label=VidEdit&message=Updated+2026-12-28&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/fav"><img alt="fav" src="https://img.shields.io/static/v1?label=fav&message=Updated+2026-12-27&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/stash-plugins"><img alt="stash-plugins" src="https://img.shields.io/static/v1?label=stash-plugins&message=Updated+2026-12-27&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/NKExplorer"><img alt="NKExplorer" src="https://img.shields.io/static/v1?label=NKExplorer&message=Updated+2026-12-26&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
@@ -14,23 +16,21 @@
 <tr><td align="center"><a href="https://github.com/tchinso/WebTrans"><img alt="WebTrans" src="https://img.shields.io/static/v1?label=WebTrans&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/blogu"><img alt="blogu" src="https://img.shields.io/static/v1?label=blogu&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/NyanKat-Tab"><img alt="NyanKat-Tab" src="https://img.shields.io/static/v1?label=NyanKat-Tab&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/Pandre_KR"><img alt="Pandre_KR" src="https://img.shields.io/static/v1?label=Pandre_KR&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/darkpsychology"><img alt="darkpsychology" src="https://img.shields.io/static/v1?label=darkpsychology&message=Updated+2026-12-11&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 </table>
 
 # 냥캣 (`tchinso`) GitHub Profile
 
-> Last refreshed automatically: **2026-12-27 23:48 UTC**
+> Last refreshed automatically: **2026-12-30 01:19 UTC**
 
 ## Language ratio across my repositories
 
 ```mermaid
 pie showData
     title Language ratio by bytes across public repositories
-    "JavaScript" : 11514634
+    "JavaScript" : 11780452
     "Python" : 3795088
-    "C#" : 2284739
-    "HTML" : 1419711
+    "C#" : 2363576
+    "HTML" : 1421902
     "CSS" : 834763
     "Rust" : 733283
     "C" : 150219
@@ -44,12 +44,12 @@ pie showData
 
 | Language | Bytes | Ratio |
 | --- | ---: | ---: |
-| JavaScript | 11,514,634 | 54.6% |
-| Python | 3,795,088 | 18.0% |
-| C# | 2,284,739 | 10.8% |
-| HTML | 1,419,711 | 6.7% |
-| CSS | 834,763 | 4.0% |
-| Rust | 733,283 | 3.5% |
+| JavaScript | 11,780,452 | 55.0% |
+| Python | 3,795,088 | 17.7% |
+| C# | 2,363,576 | 11.0% |
+| HTML | 1,421,902 | 6.6% |
+| CSS | 834,763 | 3.9% |
+| Rust | 733,283 | 3.4% |
 | C | 150,219 | 0.7% |
 | PowerShell | 130,586 | 0.6% |
 | PLpgSQL | 108,299 | 0.5% |
@@ -64,7 +64,7 @@ pie showData
     title Top file extensions by file count
     ".m4a" : 6093
     ".png" : 731
-    ".js" : 501
+    ".js" : 506
     ".webp" : 467
     ".py" : 222
     ".cs" : 201
@@ -79,15 +79,15 @@ pie showData
 | --- | --- | ---: |
 | 1 | `.m4a` | 6,093 |
 | 2 | `.png` | 731 |
-| 3 | `.js` | 501 |
+| 3 | `.js` | 506 |
 | 4 | `.webp` | 467 |
 | 5 | `.py` | 222 |
 | 6 | `.cs` | 201 |
 | 7 | `.md` | 158 |
 | 8 | `.json` | 107 |
-| 9 | `.html` | 92 |
+| 9 | `.html` | 93 |
 | 10 | `.svg` | 70 |
-| 11 | `.mjs` | 59 |
+| 11 | `.mjs` | 63 |
 | 12 | `.gif` | 54 |
 | 13 | `.sql` | 51 |
 | 14 | `.css` | 49 |
@@ -103,8 +103,8 @@ pie showData
 | 24 | `.csproj` | 18 |
 | 25 | `.ico` | 13 |
 | 26 | `.axaml` | 10 |
-| 27 | `.spec` | 8 |
-| 28 | `.toml` | 8 |
+| 27 | `.toml` | 8 |
+| 28 | `.spec` | 8 |
 | 29 | `.c` | 8 |
 | 30 | `.h` | 8 |
 
