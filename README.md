@@ -1,11 +1,12 @@
 ## Recent repositories
 
 <table width="100%">
+<tr><td align="center"><a href="https://github.com/tchinso/NKExplorer"><img alt="NKExplorer" src="https://img.shields.io/static/v1?label=NKExplorer&message=Updated+2026-12-30&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
+<tr><td align="center"><a href="https://github.com/tchinso/NyanKat-Tab"><img alt="NyanKat-Tab" src="https://img.shields.io/static/v1?label=NyanKat-Tab&message=Updated+2026-12-30&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/Grimpan"><img alt="Grimpan" src="https://img.shields.io/static/v1?label=Grimpan&message=Updated+2026-12-28&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/VidEdit"><img alt="VidEdit" src="https://img.shields.io/static/v1?label=VidEdit&message=Updated+2026-12-28&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/fav"><img alt="fav" src="https://img.shields.io/static/v1?label=fav&message=Updated+2026-12-27&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/stash-plugins"><img alt="stash-plugins" src="https://img.shields.io/static/v1?label=stash-plugins&message=Updated+2026-12-27&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/NKExplorer"><img alt="NKExplorer" src="https://img.shields.io/static/v1?label=NKExplorer&message=Updated+2026-12-26&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/MekiCopy"><img alt="MekiCopy" src="https://img.shields.io/static/v1?label=MekiCopy&message=Updated+2026-12-22&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/PersonalWiki"><img alt="PersonalWiki" src="https://img.shields.io/static/v1?label=PersonalWiki&message=Updated+2026-12-21&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/dsh-cordis-editor"><img alt="dsh-cordis-editor" src="https://img.shields.io/static/v1?label=dsh-cordis-editor&message=Updated+2026-12-21&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
@@ -15,23 +16,22 @@
 <tr><td align="center"><a href="https://github.com/tchinso/dsh-pixai"><img alt="dsh-pixai" src="https://img.shields.io/static/v1?label=dsh-pixai&message=Updated+2026-12-17&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/WebTrans"><img alt="WebTrans" src="https://img.shields.io/static/v1?label=WebTrans&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 <tr><td align="center"><a href="https://github.com/tchinso/blogu"><img alt="blogu" src="https://img.shields.io/static/v1?label=blogu&message=Updated+2026-12-15&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
-<tr><td align="center"><a href="https://github.com/tchinso/NyanKat-Tab"><img alt="NyanKat-Tab" src="https://img.shields.io/static/v1?label=NyanKat-Tab&message=Updated+2026-12-12&color=2ea44f&style=for-the-badge&logo=github" width="100%" /></a></td></tr>
 </table>
 
 # 냥캣 (`tchinso`) GitHub Profile
 
-> Last refreshed automatically: **2026-12-30 01:19 UTC**
+> Last refreshed automatically: **2027-01-01 01:22 UTC**
 
 ## Language ratio across my repositories
 
 ```mermaid
 pie showData
     title Language ratio by bytes across public repositories
-    "JavaScript" : 11780452
+    "JavaScript" : 11978131
     "Python" : 3795088
-    "C#" : 2363576
-    "HTML" : 1421902
-    "CSS" : 834763
+    "C#" : 2714369
+    "HTML" : 1425419
+    "CSS" : 838179
     "Rust" : 733283
     "C" : 150219
     "PowerShell" : 130586
@@ -44,12 +44,12 @@ pie showData
 
 | Language | Bytes | Ratio |
 | --- | ---: | ---: |
-| JavaScript | 11,780,452 | 55.0% |
-| Python | 3,795,088 | 17.7% |
-| C# | 2,363,576 | 11.0% |
-| HTML | 1,421,902 | 6.6% |
-| CSS | 834,763 | 3.9% |
-| Rust | 733,283 | 3.4% |
+| JavaScript | 11,978,131 | 54.5% |
+| Python | 3,795,088 | 17.3% |
+| C# | 2,714,369 | 12.3% |
+| HTML | 1,425,419 | 6.5% |
+| CSS | 838,179 | 3.8% |
+| Rust | 733,283 | 3.3% |
 | C | 150,219 | 0.7% |
 | PowerShell | 130,586 | 0.6% |
 | PLpgSQL | 108,299 | 0.5% |
@@ -64,11 +64,11 @@ pie showData
     title Top file extensions by file count
     ".m4a" : 6093
     ".png" : 731
-    ".js" : 506
+    ".js" : 509
     ".webp" : 467
     ".py" : 222
-    ".cs" : 201
-    ".md" : 158
+    ".cs" : 220
+    ".md" : 161
     ".json" : 107
 ```
 
@@ -79,11 +79,11 @@ pie showData
 | --- | --- | ---: |
 | 1 | `.m4a` | 6,093 |
 | 2 | `.png` | 731 |
-| 3 | `.js` | 506 |
+| 3 | `.js` | 509 |
 | 4 | `.webp` | 467 |
 | 5 | `.py` | 222 |
-| 6 | `.cs` | 201 |
-| 7 | `.md` | 158 |
+| 6 | `.cs` | 220 |
+| 7 | `.md` | 161 |
 | 8 | `.json` | 107 |
 | 9 | `.html` | 93 |
 | 10 | `.svg` | 70 |
@@ -94,19 +94,19 @@ pie showData
 | 15 | `.txt` | 42 |
 | 16 | `.rs` | 37 |
 | 17 | `.gitignore` | 34 |
-| 18 | `.cjs` | 23 |
+| 18 | `.cjs` | 25 |
 | 19 | `.gitattributes` | 20 |
 | 20 | `.glb` | 20 |
-| 21 | `.yml` | 19 |
-| 22 | `.ps1` | 19 |
+| 21 | `.ps1` | 19 |
+| 22 | `.yml` | 19 |
 | 23 | `.jpg` | 19 |
 | 24 | `.csproj` | 18 |
-| 25 | `.ico` | 13 |
-| 26 | `.axaml` | 10 |
-| 27 | `.toml` | 8 |
-| 28 | `.spec` | 8 |
-| 29 | `.c` | 8 |
-| 30 | `.h` | 8 |
+| 25 | `.rar` | 16 |
+| 26 | `.ico` | 13 |
+| 27 | `.axaml` | 12 |
+| 28 | `.toml` | 8 |
+| 29 | `.spec` | 8 |
+| 30 | `.c` | 8 |
 
 </details>
 
